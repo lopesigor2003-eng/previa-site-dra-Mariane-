@@ -1,0 +1,6 @@
+{
+  "name": "Dra Mariane Boeira Resta - Telemedicina",
+  "description": "Landing page da Dra. Mariane Boeira Resta, Médica de Família e Comunidade especialista em telemedicina com foco em atendimento humanizado para todo o Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
